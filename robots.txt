@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coalfire-create.github.io/sitemap.xml
