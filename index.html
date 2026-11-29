@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeonghan Lee (이정한) — Myongji University</title>
+<meta name="description" content="Jeonghan Lee (이정한), undergraduate researcher at Myongji University. Research on LoRA adapter merging and efficient serving of language-model experts.">
+<link rel="canonical" href="https://coalfire-create.github.io/">
+<meta property="og:title" content="Jeonghan Lee (이정한)">
+<meta property="og:description" content="Undergraduate researcher, Myongji University. LoRA merging, KV caches, efficient LLM serving.">
+<meta property="og:url" content="https://coalfire-create.github.io/">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jeonghan Lee",
+  "alternateName": "이정한",
+  "url": "https://coalfire-create.github.io/",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "Myongji University"},
+  "email": "mailto:leejh0617@mju.ac.kr",
+  "sameAs": [
+    "https://orcid.org/0009-0002-3455-4776",
+    "https://github.com/coalfire-create"
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1c1b19; --muted: #6b6860; --rule: #e4e1d9;
+    --accent: #1f4e8c; --chip: #f0eee8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --fg: #ecebe6; --muted: #9c998f; --rule: #2c2b28; --accent: #8fb4ec; --chip: #22221f; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.65 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Apple SD Gothic Neo", "Noto Serif KR", serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 72px 20px 96px; }
+  header h1 { font-size: 34px; line-height: 1.2; margin: 0 0 6px; font-weight: 600; letter-spacing: -0.01em; }
+  header h1 span { color: var(--muted); font-weight: 400; font-size: 26px; margin-left: 6px; }
+  .role { color: var(--muted); margin: 0 0 18px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 18px; font-family: ui-sans-serif, -apple-system, "Segoe UI", sans-serif; font-size: 14.5px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  h2 {
+    font: 600 12.5px/1 ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+    margin: 56px 0 18px; padding-bottom: 10px; border-bottom: 1px solid var(--rule);
+  }
+  .paper-title { font-size: 20px; line-height: 1.35; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; font-family: ui-sans-serif, -apple-system, "Segoe UI", sans-serif; font-size: 13.5px; }
+  .chips a { background: var(--chip); padding: 4px 11px; border-radius: 999px; }
+  .tldr { margin: 10px 0 0; }
+  ul.facts { padding-left: 1.1em; margin: 12px 0 0; }
+  ul.facts li { margin: 4px 0; }
+  .note { color: var(--muted); font-size: 15px; }
+  footer { margin-top: 64px; color: var(--muted); font-size: 13.5px; font-family: ui-sans-serif, -apple-system, "Segoe UI", sans-serif; }
+  @media (max-width: 520px) { main { padding: 48px 16px 72px; } header h1 { font-size: 28px; } header h1 span { font-size: 21px; display: block; margin: 4px 0 0; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Jeonghan Lee<span>이정한</span></h1>
+    <p class="role">Undergraduate researcher · College of Smart System Engineering, Myongji University, Korea</p>
+    <nav class="links">
+      <a href="mailto:leejh0617@mju.ac.kr">leejh0617@mju.ac.kr</a>
+      <a href="https://orcid.org/0009-0002-3455-4776">ORCID 0009-0002-3455-4776</a>
+      <a href="https://github.com/coalfire-create">GitHub</a>
+    </nav>
+  </header>
+
+  <h2>Research</h2>
+  <p>I work on making language models with many task-specific LoRA experts cheaper to serve without losing what each expert knows: adapter merging, shared prompt caches, and expert selection without a trained router. I pre-register hypotheses and report the ones that fail.</p>
+
+  <h2>Papers</h2>
+  <article>
+    <p class="paper-title"><a href="merge-to-read/">Merge to Read, Route to Speak: Merged LoRA Adapters as Shared Prompt Encoders for Expert Read-out</a></p>
+    <p class="meta">Jeonghan Lee · 2026 · Zenodo preprint, <a href="https://doi.org/10.5281/zenodo.24654686">doi:10.5281/zenodo.24654686</a> · arXiv (cs.CL) pending</p>
+    <p class="tldr">Encode the prompt once with a RegMean merge of the LoRA experts; let the right expert handle only the last three prompt tokens and the answer. No training, standard LoRA, no per-expert cache.</p>
+    <ul class="facts">
+      <li>Gap to the experts on 8 English and Korean classification sets: <strong>−1.3</strong> points (base-model cache −6.4); equal at 1.5B (83.3% vs 83.3%)</li>
+      <li>Router-free expert selection: 99.6% correct, at 18% of the prompt compute of running every expert</li>
+      <li>Generative tasks: matches the experts (66.3% vs 66.9%), +15.0 points over the merged model</li>
+    </ul>
+    <div class="chips">
+      <a href="merge-to-read/LeeJeonghan_MergeToRead.pdf">PDF</a>
+      <a href="https://github.com/coalfire-create/merge-to-read">Code</a>
+      <a href="https://doi.org/10.5281/zenodo.24654686">Zenodo</a>
+      <a href="https://github.com/coalfire-create/merge-to-read/blob/main/CITATION.cff">Cite</a>
+    </div>
+    <p class="note">Scale-up to Qwen2.5-7B is pre-registered and running; results will be added to the next version.</p>
+  </article>
+
+  <footer>Updated November 2026</footer>
+</main>
+</body>
+</html>
