@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://coalfire-create.github.io/">
 <meta name="google-site-verification" content="myT3NCglKSVQrtnRE1dpepoFlhLskda5d1jxeDsX_9A" />
 <meta property="og:title" content="Jeonghan Lee (이정한)">
-<meta property="og:description" content="Undergraduate researcher, Myongji University. LoRA merging, KV caches, efficient LLM serving.">
+<meta property="og:description" content="Undergraduate researcher, Myongji University. LoRA merging research, open-source tools that check AI agents' claims, and web work.">
 <meta property="og:url" content="https://coalfire-create.github.io/">
 <meta property="og:type" content="profile">
 <script type="application/ld+json">
@@ -61,6 +61,17 @@
   ul.facts { padding-left: 1.1em; margin: 12px 0 0; }
   ul.facts li { margin: 4px 0; }
   .note { color: var(--muted); font-size: 15px; }
+  .oss { display: grid; gap: 18px; }
+  .oss p { margin: 2px 0 0; }
+  .oss b { font-weight: 600; }
+  .work { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 20px; margin-top: 6px; }
+  .work figure { margin: 0; min-width: 0; }
+  .work img { width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 8px; border: 1px solid var(--rule); display: block; }
+  .work .ph { aspect-ratio: 16/10; border-radius: 8px; border: 1px solid var(--rule); background: var(--chip); display: flex; align-items: center; justify-content: center; color: var(--muted); font: 500 14px ui-sans-serif, -apple-system, sans-serif; text-align: center; padding: 12px; }
+  .work figcaption { margin-top: 10px; font-size: 15.5px; line-height: 1.5; }
+  .work figcaption b { display: block; font-size: 16.5px; }
+  .tag { display: inline-block; font: 500 11.5px ui-sans-serif, -apple-system, sans-serif; letter-spacing: .04em; color: var(--muted); border: 1px solid var(--rule); border-radius: 999px; padding: 1px 8px; margin: 4px 0 4px; }
+  @media (max-width: 560px) { .work { grid-template-columns: 1fr; } }
   footer { margin-top: 64px; color: var(--muted); font-size: 13.5px; font-family: ui-sans-serif, -apple-system, "Segoe UI", sans-serif; }
   @media (max-width: 520px) { main { padding: 48px 16px 72px; } header h1 { font-size: 28px; } header h1 span { font-size: 21px; display: block; margin: 4px 0 0; } }
 </style>
@@ -76,6 +87,8 @@
       <a href="https://github.com/coalfire-create">GitHub</a>
       <a href="https://www.linkedin.com/in/%EC%A0%95%ED%95%9C-%EC%9D%B4-889a053b0/">LinkedIn</a>
       <a href="https://huggingface.co/kanaknk">Hugging Face</a>
+      <a href="https://x.com/coalfireant">X</a>
+      <a href="https://www.threads.com/@semicolon_mem">Threads</a>
     </nav>
   </header>
 
@@ -101,6 +114,32 @@
     </div>
     <p class="note">v3 (30 Nov 2026) adds the pre-registered Qwen2.5-7B runs, including the outcomes that went against the method.</p>
   </article>
+
+  <h2>Open source</h2>
+  <div class="oss">
+    <div><b><a href="https://github.com/coalfire-create/didit">didit</a></b> &mdash; your coding agent says "Fixed!"; how often was it? Audits local Claude Code and Codex transcripts: claims versus your next message, and whether anything was run after the last edit.</div>
+    <div><b><a href="https://github.com/coalfire-create/honest-autoresearch">honest-autoresearch</a></b> &mdash; stops keep-if-better agent experiment loops from reporting seed noise as progress: sealed plans, fresh confirm seeds, multi-seed gates, a tamper-evident ledger.</div>
+    <div><b><a href="https://github.com/coalfire-create/csat-forge">csat-forge</a></b> &mdash; a parametric engine that generates Korean CSAT (수능) math problems whose answers are checked symbolically.</div>
+  </div>
+
+  <h2>Web work</h2>
+  <div class="work">
+    <figure><a href="https://www.xn--939ao50c25a89w.com"><img src="work/yongtong.jpg" alt="Yongtong-Yigang academy website" loading="lazy"></a>
+      <figcaption><b>영통이강학원</b><span class="tag">CLIENT · IN PRODUCTION</span><br>Website for a K-12 academy: course timetables, enrollment and level-test forms, and an admin dashboard with Excel export.</figcaption></figure>
+    <figure><div class="ph">Private internal system<br>(no public link)</div>
+      <figcaption><b>ENCANTO operations system</b><span class="tag">CLIENT · INTERNAL</span><br>Order and production management for a 3D studio, used daily by its staff.</figcaption></figure>
+    <figure><a href="https://sse-shin.vercel.app"><img src="work/sse.jpg" alt="Student council campaign site, College of Smart System Engineering" loading="lazy"></a>
+      <figcaption><b>Student council campaign 「信」</b><span class="tag">CLIENT</span><br>College of Smart System Engineering, Myongji University: candidate pages and 16 pledges shown as 3D before/after scenes.</figcaption></figure>
+    <figure><a href="https://me-gyeol.vercel.app"><img src="work/me.jpg" alt="Student council campaign site, Mechanical Systems Engineering" loading="lazy"></a>
+      <figcaption><b>Student council campaign 「結」</b><span class="tag">CLIENT</span><br>School of Mechanical Systems Engineering: blueprints that assemble into 3D objects as you scroll.</figcaption></figure>
+    <figure><a href="https://mju-landing.vercel.app"><img src="work/mju.jpg" alt="Myongji University concept landing page" loading="lazy"></a>
+      <figcaption><b>Myongji University 明知</b><span class="tag">CONCEPT · UNOFFICIAL</span><br>Typographic landing page built around the university's name.</figcaption></figure>
+    <figure><a href="https://hyu-love-in-deed.vercel.app"><img src="work/hyu.jpg" alt="Hanyang University concept site" loading="lazy"></a>
+      <figcaption><b>Hanyang University · Engine of Korea</b><span class="tag">CONCEPT · UNOFFICIAL</span><br>Real-time 3D scroll story with a procedural exploded-view car.</figcaption></figure>
+    <figure><a href="https://yonsei-blue-flight.vercel.app"><img src="work/yonsei.jpg" alt="Yonsei University concept site" loading="lazy"></a>
+      <figcaption><b>Yonsei University · Blue Flight</b><span class="tag">CONCEPT · UNOFFICIAL</span><br>3D scroll site following the university's eagle.</figcaption></figure>
+  </div>
+  <p class="note">Concept sites are personal design studies and are not affiliated with or endorsed by the universities.</p>
 
   <footer>Updated November 2026</footer>
 </main>
