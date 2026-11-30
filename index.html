@@ -88,9 +88,10 @@
     <p class="meta">Jeonghan Lee · 2026 · Zenodo preprint, <a href="https://doi.org/10.5281/zenodo.24654686">doi:10.5281/zenodo.24654686</a> · arXiv (cs.CL) pending</p>
     <p class="tldr">Encode the prompt once with a RegMean merge of the LoRA experts; let the right expert handle only the last three prompt tokens and the answer. No training, standard LoRA, no per-expert cache.</p>
     <ul class="facts">
-      <li>Gap to the experts on 8 English and Korean classification sets: <strong>−1.3</strong> points (base-model cache −6.4); equal at 1.5B (83.3% vs 83.3%)</li>
+      <li>Gap to the experts on 8 English and Korean classification sets: <strong>−1.3</strong> points (base-model cache −6.4); equal at 1.5B (83.3% vs 83.3%); −0.7 at 7B</li>
       <li>Router-free expert selection: 99.6% correct, at 18% of the prompt compute of running every expert</li>
-      <li>Generative tasks: matches the experts (66.3% vs 66.9%), +15.0 points over the merged model</li>
+      <li>Generative tasks: matches the experts (66.3% vs 66.9%), +15.0 points over the merged model at 0.5B; +2.7 at 7B</li>
+      <li>Scale (Qwen2.5 0.5B → 7B): the accuracy advantage over simply merging shrinks and reverses on 7B classification; reported as pre-registered</li>
     </ul>
     <div class="chips">
       <a href="merge-to-read/LeeJeonghan_MergeToRead.pdf">PDF</a>
@@ -98,7 +99,7 @@
       <a href="https://doi.org/10.5281/zenodo.24654686">Zenodo</a>
       <a href="https://github.com/coalfire-create/merge-to-read/blob/main/CITATION.cff">Cite</a>
     </div>
-    <p class="note">Scale-up to Qwen2.5-7B is pre-registered and running; results will be added to the next version.</p>
+    <p class="note">v3 (30 Nov 2026) adds the pre-registered Qwen2.5-7B runs, including the outcomes that went against the method.</p>
   </article>
 
   <footer>Updated November 2026</footer>
